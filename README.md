@@ -1,17 +1,25 @@
 # pertemuan6_2306133
 
-A new Flutter project.
+<img width="828" height="952" alt="WhatsApp Image 2026-04-16 at 20 54 25" src="https://github.com/user-attachments/assets/3ac75b0c-37c9-45a7-ad34-6efe7b903f9e" />
+<img width="829" height="956" alt="WhatsApp Image 2026-04-16 at 20 54 53" src="https://github.com/user-attachments/assets/02823e88-f767-4ca7-b70f-2ce2975d4a88" />
 
-## Getting Started
+Flutter Form & Input Validation
+>> Project ini merupakan implementasi sederhana Form dan Input Validation pada Flutter melalui fitur login. Aplikasi memvalidasi input username dan password sebelum pengguna dapat masuk ke halaman berikutnya. Project ini bertujuan untuk memahami konsep dasar penggunaan form, validasi input, serta navigasi antar halaman dalam Flutter.
 
-This project is a starting point for a Flutter application.
+✨ Fitur
+1. Input username dan password
+2. Validasi field tidak boleh kosong
+3. Navigasi ke halaman home setelah login
+4. Menampilkan username di halaman home
+   
+🧠 Konsep
+1. Form dan TextFormField
+2. validator untuk validasi input
+3. Navigasi antar halaman (passing data)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Alur Aplikasi
+1. Mengisi form login
+2. Sistem melakukan validasi:
+   Jika kosong → munculperingatan harus diisi , Jika valid → lanjut
+3. User diarahkan ke halaman home
+4. Username ditampilkan & menampilkan pesan: Selamat Datang, [Username] yang menunjukkan bahwa data berhasil dikirim dari form
